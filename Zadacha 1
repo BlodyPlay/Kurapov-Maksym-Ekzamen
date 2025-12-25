@@ -1,0 +1,12 @@
+def min_cost(n, a, b, c):
+    vartist_razovi = n * 3 * a
+    vartist_indyvidualni = n * b
+    vartist_grupovi = c
+    return min(vartist_razovi, vartist_indyvidualni, vartist_grupovi)
+
+n = int(input("Kilkist liudei: "))
+a = int(input("Tsina razovoho kvytka: "))
+b = int(input("Tsina bezlimitnoho kvytka: "))
+c = int(input("Tsina hrupovoho kvytka: "))
+
+print("Minimalna vartist:", min_cost(n, a, b, c))
